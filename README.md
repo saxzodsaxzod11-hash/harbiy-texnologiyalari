@@ -1,0 +1,1 @@
+# harbiy-texnologiyalari
